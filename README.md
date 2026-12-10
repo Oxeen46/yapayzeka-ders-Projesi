@@ -8,7 +8,7 @@ kadar korursunuz.
 
 | | |
 |---|---|
-| **Ekip** | Safa Maraşlıoğlu (bireysel) – tüm NPC'lerden sorumlu |
+| **Ekip** | Safa Maraşlıoğlu, Ufuk Furkan Tuyğun (görev dağılımı Trello'da) |
 | **Unity sürümü** | Unity 6 (6000.x LTS), Input System paketi |
 | **Trello** | https://trello.com/b/cIdQtDoQ |
 | **Durum** | v0.1-oneri – proje önerisi ve depo iskeleti |
