@@ -39,11 +39,13 @@ kadar korursunuz.
 ## Projeyi Unity'de açma
 
 1. Depoyu klonlayın: `git clone https://github.com/Oxeen46/yapayzeka-ders-Projesi.git`
-2. Unity Hub → **Add project from disk** → depo klasörünü seçin.
-3. Unity 6 ile açın; ilk açılışta `Library/` yeniden oluşturulur.
+2. Unity Hub → **Add project from disk** → depodaki `UnityProjesi/elmasHirsizlari` klasörünü seçin.
+3. Unity 6000.3.27f1 ile açın; ilk açılışta `Library/` yeniden oluşturulur.
 4. `Assets/Scenes/Main.unity` sahnesini açıp Play'e basın.
 
 ## Klasör yapısı
+
+`Assets/` yolları `UnityProjesi/elmasHirsizlari/` klasörünün içindedir.
 
 ```
 Assets/Scripts/AI/        Steering, Perception, FSM, BehaviourTree, GOAP, Fuzzy, Pathfinding
