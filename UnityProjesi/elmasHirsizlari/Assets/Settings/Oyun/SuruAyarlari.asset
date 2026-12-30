@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 630494a88490f134cade3acae175c1f0, type: 3}
+  m_Name: SuruAyarlari
+  m_EditorClassIdentifier: Oyun::FlockSettings
+  neighbourRadius: 3.5
+  separationRadius: 1.1
+  separationWeight: 3
+  alignmentWeight: 1.2
+  cohesionWeight: 1.6
+  fleeDistance: 4.2
+  fleeWeight: 3
+  wanderWeight: 0.5
+  wanderRadius: 1.2
+  wanderDistance: 1.5
+  wanderJitter: 30
+  wallDistance: 1.6
+  wallWeight: 7
+  settleTime: 0.6
+  calmSpeed: 1.2
+  fleeSpeed: 3.6

@@ -1,0 +1,5 @@
+{
+    "name": "Oyun",
+    "references": [ "Unity.InputSystem", "Unity.AI.Navigation" ],
+    "autoReferenced": true
+}

@@ -21,6 +21,7 @@ kadar korursunuz.
 | Sprint (koşma – ses üretir) | Sol Shift | Sol tetik / L3 |
 | Interact (eşya al, kapı aç, yardımcıyla konuş) | E | Güney tuşu (A / ✕) |
 | **YZ hata ayıklama görünümü** | **F1** | Select / View |
+| Pause (duraklat) | Esc | Start |
 
 ## Görevler
 
@@ -48,13 +49,13 @@ kadar korursunuz.
 `Assets/` yolları `UnityProjesi/elmasHirsizlari/` klasörünün içindedir.
 
 ```
-Assets/Scripts/AI/        Steering, Perception, FSM, BehaviourTree, GOAP, Fuzzy, Pathfinding
-Assets/Scripts/NPC/       Companion, Guard, Runaway, Flock, Thief
-Assets/Scripts/Player/    Oyuncu hareketi ve girişleri
-Assets/Scripts/Quests/    Görev yönetimi ve kayıt noktaları
-Assets/Scripts/UI/Debug/  AIDebugView.cs (F1)
-Docs/                     Öneri belgesi, mimari diyagram, teknik rapor
-Builds/                   Windows derlemesi (final)
+Assets/Scripts/Safa/Algo/   Perception, FSM, Guard, Pathfinding, Flock
+Assets/Scripts/Safa/        Quests, UI (Debug/AIDebugView.cs: F1), Audio, Visual, Editor
+Assets/Scripts/Ufuk/Algo/   BehaviourTree, Companion, Fuzzy, Steering, Runaway, GOAP, Thief
+Assets/Scripts/Ufuk/        Player (hareket, can, kamera)
+Assets/Tests/Editor/        Otomatik testler
+Docs/                       Öneri belgesi, mimari diyagram, teknik rapor
+Builds/                     Windows derlemesi (final)
 ```
 
 Varlık kaynakları için bkz. [CREDITS.md](CREDITS.md).

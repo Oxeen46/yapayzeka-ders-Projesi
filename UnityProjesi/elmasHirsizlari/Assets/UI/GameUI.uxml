@@ -1,0 +1,58 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="GameUI.uss" />
+  <ui:VisualElement name="world" class="layer" picking-mode="Ignore">
+    <ui:Label name="bubble" class="bubble" picking-mode="Ignore" />
+    <ui:Label name="marker-label" class="marker-label" picking-mode="Ignore" />
+  </ui:VisualElement>
+
+  <ui:VisualElement name="hud" class="layer" picking-mode="Ignore">
+    <ui:VisualElement class="quest-card">
+      <ui:Label name="quest-title" class="quest-title" />
+      <ui:Label name="goal" class="goal" />
+    </ui:VisualElement>
+    <ui:VisualElement class="health-card">
+      <ui:Label text="CAN" class="small-title" />
+      <ui:VisualElement class="bar"><ui:VisualElement name="health-fill" class="bar-fill health-fill" /></ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="progress" class="progress-card">
+      <ui:Label name="progress-text" class="progress-text" />
+      <ui:VisualElement name="progress-bar" class="bar"><ui:VisualElement name="progress-fill" class="bar-fill progress-fill" /></ui:VisualElement>
+    </ui:VisualElement>
+    <ui:Label name="message" class="message" />
+    <ui:Label name="prompt" class="prompt" />
+    <ui:Label name="debug-badge" class="debug-badge" text="F1   YZ GÖRÜNÜMÜ" />
+  </ui:VisualElement>
+
+  <ui:VisualElement name="failed" class="layer failed" picking-mode="Ignore">
+    <ui:Label name="fail-text" class="fail-text" />
+    <ui:Label text="Bölümün başına dönülüyor" class="fail-sub" />
+  </ui:VisualElement>
+
+  <ui:VisualElement name="menu" class="layer menu">
+    <ui:Label text="ELMAS" class="game-title" />
+    <ui:Label text="HIRSIZLARI" class="game-title game-title-second" />
+    <ui:Button name="play" text="Oyna" class="button button-main" />
+    <ui:Label text="Bölüm seç" class="small-title section" />
+    <ui:VisualElement class="row">
+      <ui:Button name="quest-1" text="1" class="button button-small" tooltip="Depo" />
+      <ui:Button name="quest-2" text="2" class="button button-small" tooltip="Sergi Salonları" />
+      <ui:Button name="quest-3" text="3" class="button button-small" tooltip="Ana Hol" />
+      <ui:Button name="quest-4" text="4" class="button button-small" tooltip="Kelebek Salonu" />
+      <ui:Button name="quest-5" text="5" class="button button-small" tooltip="Yükleme Rampası" />
+    </ui:VisualElement>
+    <ui:Button name="quit" text="Çık" class="button" />
+    <ui:Label text="WASD  hareket     Shift  koş     E  etkileşim     F1  YZ görünümü     Esc  duraklat" class="keys" />
+  </ui:VisualElement>
+
+  <ui:VisualElement name="pause" class="layer panel">
+    <ui:Label text="Duraklatıldı" class="panel-title" />
+    <ui:Button name="resume" text="Devam et" class="button button-main" />
+    <ui:Button name="pause-menu" text="Ana menü" class="button" />
+  </ui:VisualElement>
+
+  <ui:VisualElement name="end" class="layer panel">
+    <ui:Label text="Elmas sizin!" class="panel-title" />
+    <ui:Label name="stats" class="stats" />
+    <ui:Button name="end-menu" text="Ana menü" class="button button-main" />
+  </ui:VisualElement>
+</ui:UXML>
